@@ -35,7 +35,7 @@ if (isset($_POST["submit"])) {
       die('Could not connect: ' . mysqli_error( $conn));
    }
    else
-   echo 'Connected successfully  </br>';
+   echo 'Connected successfully!  </br>';
    create_database($conn);
    create_tables($conn, "1ccb8097d0e9ce9f154608be60224c7c");
    mysqli_close($conn);
@@ -250,3 +250,4 @@ function remove_database($conn){
 
 </body>
 </html>
+
